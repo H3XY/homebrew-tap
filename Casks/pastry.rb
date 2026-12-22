@@ -1,6 +1,6 @@
 cask "pastry" do
-  version "1.1.0"
-  sha256 "9ec80525e40230bc1402fcdb7af81387c5fb0b7fc311074304f86465e1496f04"
+  version "1.1.1"
+  sha256 "a7cae3521a08361d6a8559286b21f1bcb6742e6fd949a36c0bc91f1664b46405"
 
   url "https://github.com/H3XY/Pastry/releases/download/v#{version}/Pastry-v#{version}.zip"
   name "Pastry"
